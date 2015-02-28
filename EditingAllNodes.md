@@ -25,7 +25,7 @@ user: the user to run your app as.
 rails: if set to the string "false", no migrations nor asset building will be done for this app.
 packages: extra Ubuntu packages to install. These can be names of standard Ubuntu packages or two-element arrays of name/version pairs.
 server_names: an array of strings specifying DNS names the server will respond as.
-redirect_names: an array of strings that will redirect to your first server name.
+redirect_hostnames: an array of strings that will redirect to your first server name.
 env_vars: a hash of environment variables - keys are the variable name, values are the variable value. Useful for storing secrets.
 unicorn_arguments, log_run_arguments, chpst_arguments, extra_code, extra_log_code: these arguments customize how your application is started. You'll want to review chapter 4 to see how these are used.
 
@@ -51,7 +51,7 @@ git: the git URL for your site.
 root: the document root inside the repo, commonly "public".
 user: the user to clone your site as.
 server_names: an array of strings specifying DNS names the server will respond as.
-redirect_names: an array of strings that will redirect to your first server name.
+redirect_hostnames: an array of strings that will redirect to your first server name.
 
 ## Users
 
