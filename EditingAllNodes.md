@@ -15,7 +15,7 @@ Example:
         "user": "www",
         "server_names": "rebuilding-rails.com",
         "redirect_hostnames": ["www.rebuilding-rails.com"]
-      },
+      }
     }
 
 These keys are used:
