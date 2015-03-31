@@ -5,3 +5,4 @@ The top-level file where you'll make most modifications for a single host is cal
 * [[Editing all_nodes.json.erb|EditingAllNodes]]
 * [[Adding a Capistrano Task|AddingACapistranoTask]]
 * [[Adding a Chef Cookbook|AddingAChefCookbook]]
+* [[Cleaning Up VMs|CleaningUpVMs]]
