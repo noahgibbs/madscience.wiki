@@ -4,6 +4,8 @@ If you've installed the gem, you can look at its cookbook, called madscience-vag
 
 site-cookbooks/madscience-vagrant-cookbook/recipes/default.rb
 
+When in doubt, please try to use the software instead of installing manually. It's easy to forget a file or two.
+
 ## Vagrant
 
 You'll find the version of Vagrant (1.7.1 as of this writing) and the versions of specific plugins to install. Here's what that code looks like:
